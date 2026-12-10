@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement name="timeline-wrap" class="timeline-wrap">
+        <ui:VisualElement name="timeline-slots" class="timeline-slots" />
+        <ui:VisualElement name="timeline-pool" class="timeline-pool" />
+        <ui:VisualElement name="timeline-actions" class="timeline-actions">
+            <ui:Label name="timeline-feedback" class="timeline-feedback f-hand" />
+            <ui:VisualElement name="timeline-buttons" class="row" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

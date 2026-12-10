@@ -1,0 +1,26 @@
+UN//CUT final polish assets
+
+CC0 1.0 models by Innerscene, converted from GLB to FBX; textures were
+resized for use in Unity:
+- IP desk phone: https://www.innerscene.com/tools/library/3d-parts/ip-desk-phone-with-corded-handset-and-display-2efead05
+- Compact phone: https://www.innerscene.com/tools/library/3d-parts/compact-phone-5347b30a
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0 models and textures by Poly Haven:
+- Chemistry Set: https://polyhaven.com/a/chemistry_set
+- Vintage Wooden Drawer 01: https://polyhaven.com/a/vintage_wooden_drawer_01
+- Industrial Wall Lamp: https://polyhaven.com/a/industrial_wall_lamp
+- Worn Metal Rack: https://polyhaven.com/a/worn_metal_rack
+- Book Encyclopedia Set 01: https://polyhaven.com/a/book_encyclopedia_set_01
+License: https://polyhaven.com/license
+
+Lucide icons: https://lucide.dev/
+The original SVGs and the full ISC/Feather MIT license are in Lucide/.
+The PNG sprites in Resources/Uncut/Icons/Polish are rasterized from those SVGs.
+The rounded rectangle sprite is original artwork.
+The evidence-board and smartphone-screen graphics are original artwork;
+the board incorporates a cropped still from the project's existing video poster.
+
+IBM Plex Sans and IBM Plex Mono: https://github.com/IBM/plex
+SIL Open Font License 1.1; the license accompanies the fonts in
+Resources/Uncut/Fonts/OFL.txt.

@@ -1,0 +1,9 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement name="investigation-board-workspace" class="investigation-board-workspace">
+        <ui:VisualElement name="board-area" class="board-area">
+            <ui:VisualElement name="board-columns" class="board-columns" />
+        </ui:VisualElement>
+        <ui:VisualElement name="board-feedback" class="board-feedback" />
+        <ui:VisualElement name="connections-pop" class="connections-pop" />
+    </ui:VisualElement>
+</ui:UXML>

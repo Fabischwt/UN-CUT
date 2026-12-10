@@ -1,0 +1,45 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement name="video-layout" class="video-layout">
+        <ui:VisualElement class="video-primary">
+            <ui:VisualElement class="video-player">
+                <ui:VisualElement name="footage-stage" class="footage-stage">
+                    <ui:VisualElement name="video-poster" class="video-poster" />
+                    <ui:VisualElement name="video-surface" class="video-surface" />
+                    <ui:Label name="footage-legend" class="footage-legend f-mono" />
+                </ui:VisualElement>
+                <ui:VisualElement name="video-controls" class="video-controls">
+                    <ui:Label name="video-toggle" text="▶" class="control-button toggle clickable" />
+                    <ui:Label name="video-skip-back" text="−1 s" class="control-button skip clickable" />
+                    <ui:Label name="video-skip-forward" text="+1 s" class="control-button skip clickable" />
+                    <ui:Label name="time-readout" class="time-readout f-mono" />
+                    <ui:VisualElement name="scrubber" class="scrubber clickable">
+                        <ui:VisualElement class="scrub-rail">
+                            <ui:VisualElement name="scrub-fill" class="scrub-fill" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="scrub-thumb" class="scrub-thumb" />
+                    </ui:VisualElement>
+                    <ui:Label name="video-replay" text="↺" class="control-button clickable" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="video-version-toggle" class="video-version-toggle" />
+        </ui:VisualElement>
+        <ui:VisualElement class="analysis-notes">
+            <ui:VisualElement class="note-card">
+                <ui:Label name="video-note-title" class="note-title f-semi" />
+                <ui:Label name="video-note-text" class="note-text" />
+            </ui:VisualElement>
+            <ui:VisualElement class="video-clue-panel">
+                <ui:Label text="Spur sichern" class="note-title f-bold" />
+                <ui:Label name="video-clue-tip" class="note-text" />
+                <ui:Label name="video-mark-button" text="Moment sichern" class="btn primary mark-button f-bold clickable" />
+            </ui:VisualElement>
+            <ui:VisualElement class="clue-checklist">
+                <ui:VisualElement class="checklist-head">
+                    <ui:Label text="Gesicherte Spuren" class="f-semi" />
+                    <ui:Label name="video-clue-count" class="accent f-mono f-bold" />
+                </ui:VisualElement>
+                <ui:VisualElement name="video-checklist-items" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

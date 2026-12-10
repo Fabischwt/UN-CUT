@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement name="report-workspace" class="report-workspace">
+        <ui:VisualElement name="report-builder" class="report-builder">
+            <ui:VisualElement name="claim-list" class="claim-list">
+                <ui:Label text="AUSSAGEN FÜR DEN BERICHT" class="notepad-head f-type" />
+            </ui:VisualElement>
+            <ui:VisualElement name="report-preview" class="report-preview" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

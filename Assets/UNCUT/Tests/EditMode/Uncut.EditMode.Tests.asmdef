@@ -1,0 +1,9 @@
+{
+  "name": "Uncut.EditMode.Tests",
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

@@ -1,0 +1,39 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement name="hud" class="hud">
+        <ui:VisualElement class="hud-left">
+            <ui:VisualElement class="brand-row">
+                <ui:Label text="UN" class="brand f-black" />
+                <ui:Label text="//" class="brand brand-accent f-black" />
+                <ui:Label text="CUT" class="brand f-black" />
+            </ui:VisualElement>
+            <ui:Label name="case-chip" class="case-chip f-mono" />
+        </ui:VisualElement>
+        <ui:VisualElement name="hud-sticky" class="sticky" />
+        <ui:VisualElement class="hud-right">
+            <ui:VisualElement name="hud-file" class="hud-file clickable">
+                <ui:Label text="▤ AKTE" class="hud-small f-mono" />
+                <ui:Label name="evidence-button-label" text="1" class="file-count f-bold" />
+            </ui:VisualElement>
+            <ui:VisualElement name="hud-clock" class="hud-clock">
+                <ui:Label name="clock-time" text="17:42" class="clock-time f-mono f-bold" />
+                <ui:VisualElement class="clock-track">
+                    <ui:VisualElement class="clock-bar">
+                        <ui:VisualElement name="clock-fill" class="clock-fill">
+                            <ui:VisualElement class="gradient-fill" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:Label name="clock-end" class="clock-end f-mono" />
+                </ui:VisualElement>
+                <ui:Label name="live-label" text="● LIVE" class="live-label f-mono f-bold" />
+            </ui:VisualElement>
+            <ui:VisualElement name="hud-actions" class="hud-actions clickable">
+                <ui:Label text="RECHERCHE" class="hud-small f-mono" />
+                <ui:VisualElement name="action-pips" class="pips" />
+                <ui:Label name="streak-badge" class="streak-badge f-bold" />
+            </ui:VisualElement>
+            <ui:Label name="help-button" text="?" class="icon-button help-btn clickable" />
+            <ui:Label name="settings-button" text="⚙" class="icon-button clickable" />
+            <ui:Label name="fullscreen-button" text="⛶" class="icon-button clickable" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

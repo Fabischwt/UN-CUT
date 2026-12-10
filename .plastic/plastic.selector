@@ -1,0 +1,3 @@
+repository "My project 2026-11-18_17-29-59/My project@9071228293622@cloud"
+  path "/"
+    smartbranch "/main/feature_model architecture" changeset "32"

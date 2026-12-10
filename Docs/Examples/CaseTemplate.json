@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "id": "case-template",
+  "chip": "Vorlage · Umschlag",
+  "label": "FALLVORLAGE · UMSCHLAG",
+  "poster": "video-poster",
+  "startMinute": 1062,
+  "deadlineLabel": "18:30",
+  "kimIntro": "Prüfe, was im Ausschnitt tatsächlich sichtbar ist.",
+  "introCharacter": "editor",
+  "characters": [
+    {
+      "id": "editor",
+      "name": "Redaktion",
+      "avatar": "ben"
+    }
+  ],
+  "intro": {
+    "time": "17:42",
+    "stamp": "17:42:00",
+    "preview": "Ein Umschlag verschwindet aus dem Bild",
+    "closing": "Prüfe die Quelle.",
+    "titleLine1": "Ein Ausschnitt.",
+    "titleLine2": "Was fehlt?",
+    "copy": "Überprüfe den Clip und die Begleitumstände.",
+    "messages": [
+      "Ein Ausschnitt wird geteilt.",
+      "Was lässt sich wirklich belegen?"
+    ],
+    "stats": []
+  },
+  "progression": {
+    "researchActions": 2,
+    "researchForEarlyReport": 1,
+    "connectionsForEarlyReport": 1
+  },
+  "text": {
+    "upcoming": [
+      "Prüfe zuerst den viralen Ausschnitt.",
+      "Nutze die verbleibenden Aktionen für die wichtigsten Quellen.",
+      "Halte fest, was du veröffentlichen kannst."
+    ],
+    "deadlineObjective": "Prüfe die vorhandenen Quellen.",
+    "researchPrompt": "Markiere den Umschlag und vergleiche die Fassungen.",
+    "videoIntro": "Welche Aussage ist belegt?",
+    "videoFirst": "Prüfe die vorhandenen Quellen.",
+    "videoLocked": "Markiere den Umschlag und vergleiche die Fassungen.",
+    "videoOnViral": "Welche Aussage ist belegt?",
+    "videoMore": "Prüfe die vorhandenen Quellen.",
+    "timelineIntro": "Markiere den Umschlag und vergleiche die Fassungen.",
+    "timelineLocked": "Welche Aussage ist belegt?",
+    "timelineSolved": "Prüfe die vorhandenen Quellen.",
+    "timelineWrong": "Markiere den Umschlag und vergleiche die Fassungen.",
+    "falseNote": "Welche Aussage ist belegt?",
+    "exculpatoryHeld": "Prüfe die vorhandenen Quellen.",
+    "coreQuestion": "Markiere den Umschlag und vergleiche die Fassungen.",
+    "harmedHint": "Welche Aussage ist belegt?",
+    "fairnessHint": "Prüfe die vorhandenen Quellen.",
+    "publishHint": "Markiere den Umschlag und vergleiche die Fassungen."
+  },
+  "tips": {
+    "timelineMissing": "Suche nach weiteren Dokumenten.",
+    "timelineOrder": "Ordne nach tatsächlicher Ereigniszeit.",
+    "reportStart": "Beginne mit einer Aussage, die du belegen kannst."
+  },
+  "videoHint": "Achte auf den Umschlag im Bild.",
+  "researchHint": "Vergleiche, wie die beiden Fassungen enden.",
+  "reportHeadline": "Was die Redaktion belegen kann",
+  "falseOutcome": "claim",
+  "contextClaim": "context",
+  "twist": {
+    "heading": "AUFLÖSUNG",
+    "first": "Der Clip wirkt eindeutig.",
+    "found": "Die Quelle belegt nur einen Ausschnitt."
+  },
+  "videoFiles": [
+    {
+      "key": "viral",
+      "file": "viral_clip.mp4",
+      "duration": 6,
+      "label": "KURZAUSSCHNITT",
+      "chip": "Kurz",
+      "noteTitle": "Ausschnitt",
+      "note": "Das Bild endet vor dem weiteren Ablauf."
+    },
+    {
+      "key": "full",
+      "file": "original_full.mp4",
+      "duration": 18,
+      "unlock": "archive",
+      "label": "ARCHIV",
+      "chip": "Original",
+      "lockToast": "Prüfe das Archiv.",
+      "noteTitle": "Original",
+      "note": "Mehr Kontext."
+    }
+  ],
+  "evidenceItems": [
+    {
+      "id": "viral",
+      "title": "Viraler Ausschnitt",
+      "type": "Quelle",
+      "summary": "Viraler Ausschnitt",
+      "description": "Viraler Ausschnitt",
+      "icon": "·"
+    },
+    {
+      "id": "observation",
+      "title": "Umschlag im Bild",
+      "type": "Quelle",
+      "summary": "Umschlag im Bild",
+      "description": "Umschlag im Bild",
+      "icon": "·"
+    },
+    {
+      "id": "archive",
+      "title": "Archivaufnahme",
+      "type": "Quelle",
+      "summary": "Archivaufnahme",
+      "description": "Archivaufnahme",
+      "icon": "·"
+    },
+    {
+      "id": "note",
+      "title": "Redaktionsnotiz",
+      "type": "Quelle",
+      "summary": "Redaktionsnotiz",
+      "description": "Redaktionsnotiz",
+      "icon": "·"
+    }
+  ],
+  "groups": [
+    {
+      "title": "Quellen",
+      "ids": [
+        "viral",
+        "observation",
+        "archive",
+        "note"
+      ]
+    }
+  ],
+  "clueItems": [
+    {
+      "id": "envelope",
+      "label": "Umschlag",
+      "where": "im viralen Clip",
+      "evidence": "observation",
+      "versions": [
+        {
+          "video": "viral",
+          "from": 1,
+          "to": 5.9,
+          "useRegion": true,
+          "region": {
+            "x": 0.33,
+            "y": 0.4,
+            "width": 0.32,
+            "height": 0.42
+          }
+        }
+      ]
+    }
+  ],
+  "checklistOrder": [
+    "envelope"
+  ],
+  "research": [
+    {
+      "id": "archive",
+      "title": "Archiv prüfen",
+      "detail": "Dateien vergleichen",
+      "icon": "▷",
+      "who": "editor",
+      "message": "Das Archiv enthält eine längere Fassung.",
+      "kim": "Vergleiche die Versionen.",
+      "gives": [
+        "archive"
+      ]
+    },
+    {
+      "id": "note",
+      "title": "Notiz prüfen",
+      "detail": "Quellenprotokoll lesen",
+      "icon": "✉",
+      "who": "editor",
+      "message": "Die Redaktion hat eine Notiz.",
+      "kim": "Gleiche die Angaben ab.",
+      "gives": [
+        "note"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "clip",
+      "label": "Ausschnitt entsteht",
+      "evidence": "viral",
+      "order": 1
+    },
+    {
+      "id": "archive",
+      "label": "Original wird abgelegt",
+      "evidence": "archive",
+      "order": 2
+    },
+    {
+      "id": "note",
+      "label": "Redaktion prüft den Ausschnitt",
+      "evidence": "note",
+      "order": 3
+    }
+  ],
+  "connections": [
+    {
+      "a": "viral",
+      "b": "archive",
+      "text": "Die Originaldatei zeigt, wo der kurze Clip endet."
+    }
+  ],
+  "claims": [
+    {
+      "id": "context",
+      "text": "Der Beitrag zeigt nur einen Ausschnitt.",
+      "truth": "true",
+      "proof": [
+        "archive"
+      ]
+    },
+    {
+      "id": "accusation",
+      "text": "Die Aufnahme beweist einen Diebstahl.",
+      "truth": "false",
+      "why": "Der weitere Ablauf fehlt.",
+      "proof": []
+    }
+  ],
+  "exculpatoryPairs": [
+    {
+      "claim": "context",
+      "evidence": "archive"
+    }
+  ],
+  "clockEvents": [
+    {
+      "at": 48,
+      "deadline": true,
+      "toast": "Redaktionsschluss",
+      "feed": {
+        "who": "editor",
+        "text": "Die Frist ist erreicht."
+      }
+    }
+  ],
+  "story": [],
+  "feed": [],
+  "outcomeItems": [
+    {
+      "kind": "evidence",
+      "title": "Mit Belegen",
+      "subtitle": "Reaktion der Redaktion",
+      "text": "Die Redaktion bespricht die ausgewählten Aussagen.",
+      "reaction": {
+        "who": "editor",
+        "text": "Mit Belegen"
+      },
+      "followUp": {
+        "who": "editor",
+        "text": "Die Quellen bleiben in der Akte."
+      },
+      "entries": []
+    },
+    {
+      "kind": "cautious",
+      "title": "Vorsichtig formuliert",
+      "subtitle": "Reaktion der Redaktion",
+      "text": "Die Redaktion bespricht die ausgewählten Aussagen.",
+      "reaction": {
+        "who": "editor",
+        "text": "Vorsichtig formuliert"
+      },
+      "followUp": {
+        "who": "editor",
+        "text": "Die Quellen bleiben in der Akte."
+      },
+      "entries": []
+    },
+    {
+      "kind": "rushed",
+      "title": "Zu schnell",
+      "subtitle": "Reaktion der Redaktion",
+      "text": "Die Redaktion bespricht die ausgewählten Aussagen.",
+      "reaction": {
+        "who": "editor",
+        "text": "Zu schnell"
+      },
+      "followUp": {
+        "who": "editor",
+        "text": "Die Quellen bleiben in der Akte."
+      },
+      "entries": []
+    },
+    {
+      "kind": "claim",
+      "title": "Unbelegte Anschuldigung",
+      "subtitle": "Reaktion der Redaktion",
+      "text": "Die Redaktion bespricht die ausgewählten Aussagen.",
+      "reaction": {
+        "who": "editor",
+        "text": "Unbelegte Anschuldigung"
+      },
+      "followUp": {
+        "who": "editor",
+        "text": "Die Quellen bleiben in der Akte."
+      },
+      "entries": []
+    },
+    {
+      "kind": "delay",
+      "title": "Vorerst keine Veröffentlichung",
+      "subtitle": "Reaktion der Redaktion",
+      "text": "Die Redaktion bespricht die ausgewählten Aussagen.",
+      "reaction": {
+        "who": "editor",
+        "text": "Vorerst keine Veröffentlichung"
+      },
+      "followUp": {
+        "who": "editor",
+        "text": "Die Quellen bleiben in der Akte."
+      },
+      "entries": []
+    }
+  ]
+}

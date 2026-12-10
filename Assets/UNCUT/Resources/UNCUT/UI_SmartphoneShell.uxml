@@ -1,0 +1,19 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement name="phone-panel" class="phone phone-panel">
+        <ui:VisualElement class="phone-speaker" />
+        <ui:VisualElement class="phone-status">
+            <ui:Label name="phone-clock" class="f-mono" />
+            <ui:Label name="phone-close" text="✕" class="phone-close" />
+        </ui:VisualElement>
+        <ui:VisualElement class="chat-header live-chat-header">
+            <ui:VisualElement class="avatar group-avatar">
+                <ui:Label text="SR" class="avatar-letter f-semi" />
+            </ui:VisualElement>
+            <ui:VisualElement class="chat-names">
+                <ui:Label text="Schulredaktion" class="chat-name f-bold" />
+                <ui:Label name="phone-presence" text="Ben, Lina, Maya, Noah, Kim" class="chat-sub presence" />
+            </ui:VisualElement>
+            <ui:VisualElement class="online-dot" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

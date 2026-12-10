@@ -1,0 +1,20 @@
+[
+  {
+    "File": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
+    "LocalSHA256": "865BA09F5B4C3CBD3468A4BD3ACB9FCB2F8740C54317482F0BCD4ED1D3655CEE",
+    "RemoteSHA256": "865ba09f5b4c3cbd3468a4bd3acb9fcb2f8740c54317482f0bcd4ed1d3655cee",
+    "Match": true
+  },
+  {
+    "File": "text_encoders/qwen_3_8b_fp8mixed.safetensors",
+    "LocalSHA256": "ABAD16806E0CBABC54E0325D6565847443FE396D5F0BE38BB3CD3FE75A1201D6",
+    "RemoteSHA256": "abad16806e0cbabc54e0325d6565847443fe396d5f0be38bb3cd3fe75a1201d6",
+    "Match": true
+  },
+  {
+    "File": "vae/full_encoder_small_decoder.safetensors",
+    "LocalSHA256": "EA4273F02D1FAFBF8E1D1C2CF6018ED8748652EB0BF34F2DD91171F16F15AB62",
+    "RemoteSHA256": "ea4273f02d1fafbf8e1d1c2cf6018ed8748652eb0bf34f2dd91171f16f15ab62",
+    "Match": true
+  }
+]

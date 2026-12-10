@@ -1,0 +1,16 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement name="chat-message" class="live-message">
+        <ui:VisualElement name="chat-sender" class="chat-sender">
+            <ui:VisualElement name="chat-avatar" class="avatar small">
+                <ui:Label name="chat-avatar-letter" class="avatar-letter f-semi" />
+            </ui:VisualElement>
+            <ui:Label name="chat-sender-name" class="sender-name" />
+            <ui:Label name="chat-kim-badge" text="KI" class="ki-badge f-bold" />
+        </ui:VisualElement>
+        <ui:VisualElement name="chat-bubble" class="bubble incoming">
+            <ui:Label name="chat-tag" class="bubble-tag f-mono" />
+            <ui:Label name="chat-text" class="bubble-text" />
+            <ui:Label name="chat-time" class="bubble-time f-mono" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

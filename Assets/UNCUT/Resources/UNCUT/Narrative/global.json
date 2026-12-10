@@ -1,0 +1,41 @@
+{
+  "id": "global-introduction",
+  "shots": [
+    {
+      "image": "UNCUT/Narrative/intro-1",
+      "title": "SECHS SEKUNDEN",
+      "subtitle": "Ein Ausschnitt. Ein Verdacht. Tausend Weiterleitungen. Noch bevor jemand nachfragt, steht ein Urteil im Raum.",
+      "duration": 10,
+      "audio": "UNCUT/Narrative/voice-0"
+    },
+    {
+      "image": "UNCUT/Narrative/intro-4",
+      "title": "MENSCHEN HINTER DEN BILDERN",
+      "subtitle": "Ein falscher Vorwurf trifft echte Menschen. Wer veröffentlicht, trägt Verantwortung – auch unter Zeitdruck.",
+      "duration": 8,
+      "audio": "UNCUT/Narrative/voice-1"
+    },
+    {
+      "image": "UNCUT/Narrative/intro-3",
+      "title": "UN//CUT",
+      "subtitle": "Eine unabhängige Redaktion. Wir recherchieren, was zwischen Schnitt und Schlagzeile verloren geht.",
+      "duration": 8,
+      "audio": "UNCUT/Narrative/voice-2"
+    },
+    {
+      "image": "UNCUT/Narrative/intro-2",
+      "title": "KIM · DEINE KI-KOLLEGIN",
+      "subtitle": "Du übernimmst die Recherche. Ich halte die Verbindung zu unseren Quellen. Prüfe auch meine Einschätzungen: Eine Behauptung ist noch kein Beleg.",
+      "duration": 10,
+      "audio": "UNCUT/Narrative/voice-3"
+    },
+    {
+      "image": "UNCUT/Narrative/intro-5",
+      "title": "DEINE RECHERCHE. DEINE VERANTWORTUNG.",
+      "subtitle": "Du bist investigative Journalistin oder investigativer Journalist bei UN//CUT. Sichere Spuren, prüfe Quellen und veröffentliche nur, was du belegen kannst. Der erste Fall wartet.",
+      "duration": 14,
+      "audio": "UNCUT/Narrative/voice-4"
+    }
+  ]
+}
+

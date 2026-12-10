@@ -1,0 +1,9 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="kim-chat-composer">
+        <ui:Label text="Nachricht an Kim" class="kim-chat-caption" />
+        <ui:VisualElement class="kim-chat-row">
+            <ui:TextField name="kim-chat-input" class="kim-chat-input" />
+            <ui:Button name="kim-chat-send" text="Senden" class="kim-chat-send" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

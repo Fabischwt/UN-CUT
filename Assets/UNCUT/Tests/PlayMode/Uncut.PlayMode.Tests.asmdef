@@ -1,0 +1,10 @@
+{
+  "name": "Uncut.PlayMode.Tests",
+  "references": [
+    "Unity.InputSystem",
+    "Unity.InputSystem.TestFramework"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

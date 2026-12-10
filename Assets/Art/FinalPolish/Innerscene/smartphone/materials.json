@@ -1,0 +1,202 @@
+[
+  {
+    "name": "Anodised aluminium frame",
+    "images": [
+      "el101_col_d0d2d6_satin",
+      "el101_beadblast_normal"
+    ],
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 1.0,
+    "roughness": 0.41999998688697815
+  },
+  {
+    "name": "Antenna band polymer",
+    "images": [
+      "3d41ecb4474cbd2e"
+    ],
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.550000011920929
+  },
+  {
+    "name": "Button gap",
+    "images": [
+      "2c9a6aed8087620e"
+    ],
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.6000000238418579
+  },
+  {
+    "name": "Coated camera lens element",
+    "images": [
+      "912756706a5b3289"
+    ],
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.03999999910593033
+  },
+  {
+    "name": "Cover glass (transmissive)",
+    "images": [
+      "93b713d2f351af49"
+    ],
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.019999999552965164
+  },
+  {
+    "name": "Display edge and mask black",
+    "images": [
+      "5f7694af4b360ef0"
+    ],
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5
+  },
+  {
+    "name": "Display showing a generic lock screen",
+    "images": [
+      "el101_compact_phone_screen",
+      "el101_compact_phone_screen"
+    ],
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.30000001192092896
+  },
+  {
+    "name": "Flash diffuser",
+    "images": [
+      "927bb08767786f52"
+    ],
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.3199999928474426
+  },
+  {
+    "name": "Frosted back glass",
+    "images": [
+      "el101_col_e4e4e0_matte",
+      "el101_frost_normal"
+    ],
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.3799999952316284
+  },
+  {
+    "name": "Lens barrel black",
+    "images": [
+      "e64a4fec7d37b96c"
+    ],
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.6000000238418579
+  },
+  {
+    "name": "Lens cover glass (transmissive)",
+    "images": [
+      "93b713d2f351af49"
+    ],
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.0
+  },
+  {
+    "name": "Lens ring aluminium",
+    "images": [
+      "el101_col_d0d2d6_satin",
+      "el101_brushed_normal"
+    ],
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 1.0,
+    "roughness": 0.2199999988079071
+  },
+  {
+    "name": "Nickel-plated steel",
+    "images": [
+      "164339f80a5943c6"
+    ],
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 1.0,
+    "roughness": 0.3199999928474426
+  },
+  {
+    "name": "Port and hole interior",
+    "images": [
+      "36272c6c5285d76d"
+    ],
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.699999988079071
+  }
+]
