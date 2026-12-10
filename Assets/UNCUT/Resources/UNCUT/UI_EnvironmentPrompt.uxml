@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement name="environment-interaction-prompt" class="environment-interaction-prompt">
+        <ui:Label name="environment-interaction-title" class="environment-prompt-title f-semi" />
+        <ui:Label name="environment-interaction-action" class="environment-prompt-action f-mono" />
+    </ui:VisualElement>
+</ui:UXML>
+

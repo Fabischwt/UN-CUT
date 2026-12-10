@@ -1,0 +1,8 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement name="station-hotspot" class="hotspot">
+        <ui:VisualElement name="station-hotspot-tag" class="hotspot-tag">
+            <ui:Label name="station-hotspot-number" class="hotspot-num f-bold" />
+            <ui:Label name="station-hotspot-label" class="f-semi" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Body, black plastic",
+    "images": [
+      "o8_phone_black_basecolor"
+    ],
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.44999998807907104
+  },
+  {
+    "name": "Coiled cord",
+    "images": [
+      "o8_cable_basecolor"
+    ],
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.699999988079071
+  },
+  {
+    "name": "Display bezel, gloss black",
+    "images": [
+      "o8_gloss_black_basecolor"
+    ],
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.25
+  },
+  {
+    "name": "Feature keys, grey",
+    "images": [
+      "cb7560176e4e2a95"
+    ],
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.44999998807907104
+  },
+  {
+    "name": "Keys with printed digits",
+    "images": [
+      "o8_keys_dark_basecolor"
+    ],
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.4000000059604645
+  },
+  {
+    "name": "Message light",
+    "images": [
+      "ee635affa107bcf6"
+    ],
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.30000001192092896
+  },
+  {
+    "name": "Navigation ring, silver",
+    "images": [
+      "b8_alu_anodized_basecolor"
+    ],
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.8500000238418579,
+    "roughness": 0.3199999928474426
+  },
+  {
+    "name": "Screen, dark glossy glass",
+    "images": [
+      "o8_screen_basecolor"
+    ],
+    "color": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.10000000149011612
+  }
+]
